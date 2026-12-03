@@ -202056,7 +202056,7 @@
     "ExpiryDate": "November 27, 2031"
   },
   {
-    "fullname": "LI*********E MU**Z BA*A",
+    "fullname": "LI*********E BA*A MU**Z",
     "licenseType": "BANK & ARMOR GUARD",
     "lesp_number": "R07-202611001100 1999-12-07",
     "ExpiryDate": "November 27, 2031"
@@ -202096,5 +202096,119 @@
     "licenseType": "SECURITY GUARD",
     "lesp_number": "R07-202611001106 1998-10-17",
     "ExpiryDate": "November 27, 2031"
+  },
+  {
+    "fullname": "CA*L LA*****N LE****A",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R03-202612000106 2000-11-08",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "ME*******Y DO****O MI****O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R03-202612000107 2002-11-24",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "JH******K AL*****E SA****S",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R11-202611000842 1999-01-29",
+    "ExpiryDate": "November 20, 2031"
+  },
+  {
+    "fullname": "HA***N NMN JU****I",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000108 1996-12-25",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "AL**R AL****Z JA****O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000109 1984-09-28",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "DH*********V PO**A LI***A",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000110 2001-05-07",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "NO*****L CU***Z ES*****S",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000111 1986-11-12",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "SH***A DE******Z PE****A",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000112 1976-06-15",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "BE******O ZA***O RO******Z III",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000113 2001-08-17",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "CH*****O CA******N SA**D",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000114 1998-01-14",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "JO******K AT*S PA******N",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000115 1999-12-30",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "RO****O OR***A OM**D",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R07-202612000116 1987-11-27",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "DA***O FL***S MA***O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R06-202612000117 1964-12-16",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "AS***T BI***A BO**E",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "NCR-202612000118 1987-02-04",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "LO***A SE*****O BA******T",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R06-202612000119 1968-08-15",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "CH********R RE***S CA****O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R05-202612000120 1992-03-31",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "ED**R BU*O TU*****N",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R4B-202612000121 2000-02-04",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "JE************N MA*******G CA*****N",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R02-202612000122 1995-12-23",
+    "ExpiryDate": "December 02, 2031"
+  },
+  {
+    "fullname": "JA***N ES*****U MA*****N",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R02-202612000123 2002-09-05",
+    "ExpiryDate": "December 02, 2031"
   }
 ]
