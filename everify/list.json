@@ -201888,9 +201888,9 @@
     "ExpiryDate": "November 20, 2031"
   },
   {
-    "fullname": "REY FA******G DE******A",
+    "fullname": "REY PA******G DE******A",
     "licenseType": "BANK & ARMOR GUARD",
-    "lesp_number": "R06-202611000827 1980-05-11",
+    "lesp_number": "R02-202611000827 1980-05-11",
     "ExpiryDate": "November 20, 2031"
   },
   {
@@ -202432,5 +202432,59 @@
     "licenseType": "BANK & ARMOR GUARD",
     "lesp_number": "R07-202612000310 1988-02-03",
     "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "VI**I VA****Z MA******O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R13-202612000311 2001-09-17",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "JE**N AL*E AV****A",
+    "licenseType": "BANK & ARMOR GUARD",
+    "lesp_number": "R11-202612000312 1969-04-03",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "DI*****O ER***A DU***E",
+    "licenseType": "BANK & ARMOR GUARD",
+    "lesp_number": "R13-202612000313 1988-09-28",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "RA**L YU***S BE*****Z",
+    "licenseType": "BANK & ARMOR GUARD",
+    "lesp_number": "R13-202612000314 1983-07-03",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "KE****H NMN BE*****Z",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "NCR-202612000315 2001-08-06",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "KL**T BU**N BE****O",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R08-202612000316 1990-07-08",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "CH******N AB*****A LI****N",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R07-202612000317 1999-05-12",
+    "ExpiryDate": "December 07, 2031"
+  },
+  {
+    "fullname": "JE***E MA****O AÑ*S",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R06-202612000418 1990-07-18",
+    "ExpiryDate": "December 09, 2031"
+  },
+  {
+    "fullname": "JA***M BO******S TA****S",
+    "licenseType": "SECURITY GUARD",
+    "lesp_number": "R05-202612000419 2007-09-22",
+    "ExpiryDate": "December 09, 2031"
   }
 ]
